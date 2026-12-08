@@ -1,0 +1,35 @@
+category,name,url
+Guideline,GINA,https://ginasthma.org/reports/
+Guideline,GOLD,https://goldcopd.org/
+Regulatory,Drugs FDA,https://www.accessdata.fda.gov/scripts/cder/daf/
+Regulatory,DailyMed,https://dailymed.nlm.nih.gov/dailymed/
+Trial,PATHWAY,https://clinicaltrials.gov/study/NCT02054130
+Trial,NAVIGATOR,https://clinicaltrials.gov/study/NCT03347279
+Trial,SOURCE,https://clinicaltrials.gov/study/NCT03406078
+Trial,DESTINATION,https://clinicaltrials.gov/study/NCT03706079
+Trial,COURSE,https://clinicaltrials.gov/study/NCT04039113
+Trial,OBERON,https://clinicaltrials.gov/study/NCT05166889
+Trial,TITANIA,https://clinicaltrials.gov/study/NCT05158387
+Trial,MIRANDA,https://clinicaltrials.gov/study/NCT06040086
+Trial,PROSPERO,https://clinicaltrials.gov/study/NCT05742802
+Trial,BOREAS,https://clinicaltrials.gov/study/NCT03930732
+Trial,NOTUS,https://clinicaltrials.gov/study/NCT04456673
+Trial,AERIFY,https://clinicaltrials.gov/search?term=AERIFY%20itepekimab
+Trial,Astegolimab,https://clinicaltrials.gov/search?intr=Astegolimab
+Trial,MATINEE,https://clinicaltrials.gov/search?term=MATINEE%20mepolizumab
+Trial,METREX,https://clinicaltrials.gov/search?term=METREX%20mepolizumab
+Trial,METREO,https://clinicaltrials.gov/search?term=METREO%20mepolizumab
+Dataset,GSE67472,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472
+Dataset,GSE37147,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37147
+Dataset,PXD067791,https://proteomecentral.proteomexchange.org/ui?pxid=PXD067791
+Database,UniProt,https://www.uniprot.org/
+Database,GWAS Catalog,https://www.ebi.ac.uk/gwas/
+Database,Reactome,https://reactome.org/
+Database,GO,https://geneontology.org/
+Database,STRING,https://string-db.org/
+Database,IntAct,https://www.ebi.ac.uk/intact/
+Database,Open Targets,https://platform.opentargets.org/
+Database,KEGG,https://www.kegg.jp/
+Database,MSigDB,https://www.gsea-msigdb.org/gsea/msigdb/
+Database,PRIDE,https://www.ebi.ac.uk/pride/
+Database,ProteomeXchange,https://www.proteomexchange.org/
